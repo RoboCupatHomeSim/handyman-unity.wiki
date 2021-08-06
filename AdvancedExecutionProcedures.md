@@ -1,23 +1,22 @@
 # How to Create the EnvironmentInfoXX.json
 
-If HandymanConfig.json is executed with isGraspableObjectsPositionRandom as **true**, the layout information is exported to EnvironmentInfoXX.json when executed.
-
-Thereafter, the layout information can be loaded from the EnvironmentInfoXX.json file that was output to perform a simulation with the same layout conditions each time by executing HandymanConfig.json with isGraspableObjectsPositionRandom set to **false**.  
-In this case, an error is triggered during execution if an existing EnvironmentInfoXX.json file is not found.
+If you set isGraspableObjectsPositionRandom to **true** in HandymanConfig.json and run the application, EnvironmentInfoXX.json will be output.  
+The position of the objects and the grasping target will be determined automatically.
 
 
-# Resuming the Challenge from the Next Task After Ending a Task Before Completion
+# Resume the Competition from the middle
 
-This section describes how to resume the challenge from the next task if the previous task is ended before completion for some reason.
+If a session is terminated before completion for any reason, have to restart the application and resume the competition from the next session.
 
-If isScoreFileUsed is **true** in HandymanConfig.json, the file already including scores can be used to start the next task in the challenge.
+In that case, first add the score of the session that ended illegally to HandymanScore.txt.  
+Then set isScoreFileUsed to true in HandymanConfig.json and run the application. The application will then read the scores from the HandymanScore.txt and resume the competition from the next session that ended illegally.
 
 
-# Playback of Robot Movements During the Challenge
+# Playback of Robot Movements during the session
 
-This section describes how to easily play back the movements of the robot for later review of the robot movements during the challenge. **Be aware this playback cannot fully reproduce collisions and changes to points during the challenge.**
+This section describes how to playback the robot's movements during the session so that you can check them later. **Be aware this playback cannot fully reproduce collisions and changes to scores.**
 
-If HandymanConfig.json is executed with playbackType as **1**, the operational information during the challenge is exported to PlaybackXX.dat.
+If you run the application with playbackType set to **1** in HandymanConfig.json, the robot's movements during the session will be exported to PlaybackXX.dat.  
+After that, set the playbackType to **2** and then run the application to read and play the robot's movements from Playback00.dat.
 
-Thereafter, load the operational information from Playback**00**.dat and play back the movements by setting playbackType to **2** in HandymanConfig.json and executing the program.  
-Make sure the number for the file to load is "00" for playback. The file name needs to be changed to "00" because the number of the attempt is used when recording the operation. Only one file can be used for playback each time the program starts.
+Note the number for the file to read is “00” for playback. You need to change the file name number to "00". Only one file can be used for playback each time.
