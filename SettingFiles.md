@@ -57,6 +57,14 @@ HandymanConfig.json is a dedicated Handyman settings file.
   <td> 8 </td><td> bgmVolume </td><td> float </td><td> 0.01 </td>
   <td> BGM Volume. (between 0 and 1)</td>
 </tr>
+<tr>
+  <td> 9 </td><td> reduceLoadInDataGen </td><td> bool </td><td> true </td>
+  <td> Reduce the load of the robot's sensor data or not when generating competition data. <br>
+  (The generating competition data means isGraspableObjectsPositionRandom=true) <br>
+  This parameter is used to avoid a lot of robot sensor data flowing and slowing down the PC performance. <br>
+  <strong>true:</strong> Reduce the robot's sensor data when generating competition data. <br>
+  <strong>false:</strong> Same as always. </td>
+</tr>
 </table>
 
 
