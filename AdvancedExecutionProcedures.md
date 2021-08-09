@@ -3,6 +3,18 @@
 If you set isGraspableObjectsPositionRandom to **true** in HandymanConfig.json and run the application, EnvironmentInfoXX.json will be output.  
 The position of the objects and the grasping target will be determined automatically.
 
+The specific steps are as follows.  
+1. Set the isGraspableObjectsPositionRandom in HandymanConfig.json to **true**.
+1. Enable the layout you want to use in the Unity scene.
+1. Enable GraspingCandidates that you want to place in the Unity scene.  
+\* If the number of grasping candidates is more than the number of placement candidates, an error will occur.
+1. Start a ROS application.
+1. Run Handyman.  
+\* Control a human avatar as needed. Press "1" in the Game view to start controlling Ethan, "2" to start controlling EthanWoman. It is easier to control when both Scene view and Game view are displayed.  
+\* Please note that when grasping objects are placed randomly, they may fall to the floor.
+1. Stop Handyman.
+1. Open EnvironmentInfoXX.json and modify taskMessage and correctedTaskMessage as necessary.
+
 
 # Resume the Competition from the middle
 
