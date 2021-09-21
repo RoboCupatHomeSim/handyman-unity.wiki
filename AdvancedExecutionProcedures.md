@@ -1,7 +1,8 @@
 # How to Create the EnvironmentInfoXX.json
 
 If you set isGraspableObjectsPositionRandom to **true** in HandymanConfig.json and run the application, EnvironmentInfoXX.json will be output.  
-The position of the objects and the grasping target will be determined automatically.
+The position of the objects and the grasping target will be determined automatically.  
+Note that EnvironmentInfo**01**.json and AvatarMotions**01**.dat will be updated when you perform the following data generation procedure.
 
 The specific steps are as follows.  
 1. Set the isGraspableObjectsPositionRandom in HandymanConfig.json to **true**.
