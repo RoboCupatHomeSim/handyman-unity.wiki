@@ -18,7 +18,7 @@ e.g. GraspingCandidates/white_cup#1
 \* Control a human avatar as needed. Press "1" in the Game view to start controlling Ethan, "2" to start controlling EthanWoman. It is easier to control when both Scene view and Game view are displayed.  
 \* Please note that the object may fall to the floor when the graspable objects are randomly placed.
 1. Stop Handyman.
-1. Open EnvironmentInfoXX.json and modify taskMessage and correctedTaskMessage as necessary.
+1. Open EnvironmentInfoXX.json and modify taskMessage and correctedTaskMessage appropriately.
 
 
 # Resume the Competition from the middle
