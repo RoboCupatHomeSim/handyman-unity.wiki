@@ -15,8 +15,9 @@ e.g. GraspingCandidates/white_cup#1
 \* If the number of grasping candidates is more than the number of grasping candidates positions, an error will occur.
 1. Start a ROS application.
 1. Run Handyman.  
-\* Control a human avatar as needed. Press "1" in the Game view to start controlling Ethan, "2" to start controlling EthanWoman. It is easier to control when both Scene view and Game view are displayed.  
-\* Please note that the graspable objects may fall to the floor.
+Control a human avatar as needed. Press "1" in the Game view to start controlling Ethan, "2" to start controlling EthanWoman. It is easier to control when both Scene view and Game view are displayed.  
+If you want to generate human avatar motions, you need to control the avatar for 600 seconds. If you don't need to generate human avatar motions, you don't need to wait 600 seconds, just replace AvatarMotions01.dat with an empty file.  
+\* Please note that the grasping object may fall to the floor depending on its placement.
 1. Stop Handyman.
 1. Open EnvironmentInfoXX.json and modify taskMessage and correctedTaskMessage appropriately.
 
