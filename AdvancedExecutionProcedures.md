@@ -16,7 +16,7 @@ e.g. GraspingCandidates/white_cup#1
 1. Start a ROS application.
 1. Run Handyman.  
 \* Control a human avatar as needed. Press "1" in the Game view to start controlling Ethan, "2" to start controlling EthanWoman. It is easier to control when both Scene view and Game view are displayed.  
-\* Please note that the object may fall to the floor when the graspable objects are randomly placed.
+\* Please note that the graspable objects may fall to the floor.
 1. Stop Handyman.
 1. Open EnvironmentInfoXX.json and modify taskMessage and correctedTaskMessage appropriately.
 
