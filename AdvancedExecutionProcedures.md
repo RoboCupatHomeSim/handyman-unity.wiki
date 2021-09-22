@@ -20,7 +20,7 @@ Control a human avatar as needed. Press "1" in the Game view to start controllin
 If you want to generate human avatar motions, you need to control the avatar for 600 seconds. If you don't need to generate human avatar motions, you don't need to wait 600 seconds, just replace AvatarMotions01.dat with an empty file.  
 \* Please note that the grasping object may fall to the floor depending on its placement.
 1. Stop Handyman.
-1. Open EnvironmentInfoXX.json and modify taskMessage and correctedTaskMessage appropriately.
+1. Open EnvironmentInfoXX.json and modify taskMessage, correctedTaskMessage, graspingTargetName and destinationName appropriately.
 
 
 # Resume the Competition from the middle
