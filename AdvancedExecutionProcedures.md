@@ -7,7 +7,7 @@ Note that EnvironmentInfo**01**.json and AvatarMotions**01**.dat will be updated
 The specific steps are as follows.  
 1. Set the isGraspableObjectsPositionRandom in HandymanConfig.json to **true**.
 1. Enables the root object of the layout you want to use in the Unity scene.  
-e.g. Layout2020HM01
+e.g. Layout2020HM01  
 ![EnableLayout](https://github.com/RoboCupatHomeSim/handyman-unity/wiki/images/enable-layout.png)
 1. If necessary, move cubes named GraspingCandidatesPositionXX in the Unity scene.  
 e.g. Layout2020HM01/GraspingCandidatesPositions/Lobby/GraspingCandidatesPositionXX.  
